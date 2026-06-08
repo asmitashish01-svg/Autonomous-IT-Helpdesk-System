@@ -541,31 +541,3 @@ The system tracks:
 7. **Auto-categorization:** Deep learning for better categorization
 8. **Integration:** Additional system integrations (ServiceNow, etc.)
 
-## Contributing
-
-Contributions welcome! Please:
-1. Fork the repository
-2. Create feature branch
-3. Commit changes
-4. Push to branch
-5. Create Pull Request
-
-## License
-
-Proprietary - HCLTech
-
-## Support
-
-For issues and questions:
-- Email: support@hcltech.com
-- Documentation: [Link to wiki]
-- Issue Tracker: [Link to tracker]
-
-## Version
-
-**v1.0.0** - June 2026
-
----
-
-**Last Updated:** June 8, 2026
-**Author:** Autonomous IT Helpdesk Team
